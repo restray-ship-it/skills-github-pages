@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Philipp Melendez — Cosmetic Regulatory Consultant | MoCRA · Labeling · GMP · OTC</title>
+<meta name="description" content="Independent cosmetic regulatory consultant. MoCRA facility registration and product listings, labeling and claims review, GMP documentation, OTC monograph compliance. Bakersfield, CA — serving brands everywhere.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Trirong:ital,wght@0,400;0,500;0,600;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f6f4;
+  --paper-dim:#efedea;
+  --ink:#17131a;
+  --ink-soft:#4a434e;
+  --pearl-pink:#f2dde6;
+  --pearl-mint:#dcebe2;
+  --pearl-blue:#dde4f2;
+  --pearl-lilac:#eadff2;
+  --irid:linear-gradient(110deg,#f2dde6 0%,#dcebe2 28%,#dde4f2 55%,#eadff2 80%,#f2dde6 100%);
+  --rule:rgba(23,19,26,.85);
+  --rule-soft:rgba(23,19,26,.28);
+  --serif:'Trirong',Georgia,serif;
+  --body:'EB Garamond',Georgia,serif;
+  --mono:'Space Mono','Courier New',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:19px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:clip;
+}
+::selection{background:var(--ink);color:var(--paper)}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#8a6d97}
+a:focus-visible,button:focus-visible{outline:2px solid #8a6d97;outline-offset:3px}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+
+/* iridescent helpers */
+.irid-bg{background:var(--irid);background-size:300% 300%;animation:sheen 14s ease-in-out infinite}
+@keyframes sheen{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.irid-text{
+  background:var(--irid);background-size:300% 300%;
+  animation:sheen 10s ease-in-out infinite;
+  padding:0 .08em;
+  box-decoration-break:clone;-webkit-box-decoration-break:clone;
+}
+.badge.irid-bg{background:var(--irid);background-size:300% 300%;animation:sheen 14s ease-in-out infinite;color:var(--ink)}
+
+.frame{max-width:1240px;margin:0 auto;border-left:1px solid var(--rule);border-right:1px solid var(--rule);background:var(--paper)}
+section{border-bottom:1px solid var(--rule);padding:clamp(3rem,7vw,5.5rem) clamp(1.25rem,5vw,4rem);position:relative}
+.badge{
+  position:absolute;top:-0.85em;left:clamp(1.25rem,5vw,4rem);
+  background:var(--ink);color:var(--paper);
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;
+  padding:.35em 1em;line-height:1;
+}
+.badge--irid{color:var(--ink)}
+
+/* ---------- header ---------- */
+header{
+  border-bottom:1px solid var(--rule);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1rem clamp(1.25rem,5vw,4rem);
+  flex-wrap:wrap;background:var(--paper);
+  position:sticky;top:0;z-index:20;
+}
+.brand{font-family:var(--mono);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.brand span{
+  display:inline-block;width:.6em;height:.6em;border-radius:50%;
+  background:var(--irid);background-size:300% 300%;animation:sheen 8s ease-in-out infinite;
+  vertical-align:baseline;margin:0 .15em;
+}
+nav{display:flex;gap:1.6rem;flex-wrap:wrap}
+nav a{
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+  text-decoration:none;padding:.6rem 0;position:relative;
+}
+nav a::after{content:"";position:absolute;left:0;bottom:.35rem;height:1px;width:0;background:var(--ink);transition:width .25s ease-out}
+nav a:hover::after{width:100%}
+nav a:hover{color:var(--ink)}
+@media (max-width:640px){ nav{display:none} }
+
+/* ---------- hero ---------- */
+.hero{padding-top:clamp(3.5rem,8vw,6rem)}
+.hero-grid{display:grid;gap:3rem;align-items:center}
+@media (min-width:900px){.hero-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.hero .kicker{
+  font-family:var(--mono);font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--ink-soft);margin-bottom:1.75rem;display:block;
+}
+.hero h1{
+  font-family:var(--serif);font-weight:500;
+  font-size:clamp(2.5rem,6.5vw,5.2rem);
+  line-height:1.04;letter-spacing:-.01em;max-width:13ch;
+}
+.hero h1 em{font-style:italic}
+.hero .lede{margin-top:2rem;max-width:52ch;font-size:1.15rem;color:var(--ink-soft)}
+.hero .cta-row{margin-top:2.5rem;display:flex;gap:1.25rem;flex-wrap:wrap;align-items:center}
+.btn{
+  display:inline-block;font-family:var(--mono);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+  padding:1rem 1.9rem;border:1px solid var(--ink);text-decoration:none;min-height:44px;
+  transition:background .2s ease-out,color .2s ease-out;
+}
+.btn--solid{background:var(--ink);color:var(--paper)}
+.btn--solid:hover{background:var(--irid);background-size:300% 300%;animation:sheen 6s ease-in-out infinite;color:var(--ink);border-color:var(--ink)}
+.btn--ghost:hover{background:var(--ink);color:var(--paper)}
+.char{display:inline-block;opacity:0;transform:translateY(.4em)}
+.char.on{opacity:1;transform:none;transition:opacity .5s ease-out,transform .5s ease-out}
+
+.hero-art{position:relative}
+.hero-art svg:not(.stamp){display:block;width:100%;height:auto}
+.stamp{
+  position:absolute;right:4%;top:-6%;width:clamp(96px,10vw,140px);height:auto;
+  animation:spin 24s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---------- ticker ---------- */
+.marquee{overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--rule);padding:.85rem 0}
+.marquee-track{display:inline-block;animation:scroll 30s linear infinite}
+.marquee-track span{font-family:var(--mono);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;margin:0 2rem;color:var(--ink)}
+.marquee-track b{font-weight:400;opacity:.55}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ---------- services ---------- */
+.svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:2rem;flex-wrap:wrap}
+.svc-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4.5vw,3.1rem);line-height:1.1;max-width:16ch}
+.svc-head p{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.spec-grid{margin-top:3rem;display:grid;gap:2rem}
+@media (min-width:760px){.spec-grid{grid-template-columns:1fr 1fr}}
+.spec{
+  border:1px solid var(--rule);background:var(--paper);
+  padding:1.6rem 1.6rem 1.4rem;position:relative;
+  transition:transform .25s ease-out,box-shadow .25s ease-out;
+}
+.spec:hover{transform:translateY(-4px);box-shadow:6px 6px 0 var(--pearl-blue)}
+.spec::before{content:"";position:absolute;inset:6px;border:1px dashed var(--rule-soft);pointer-events:none}
+.spec-meta{
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);
+  padding-bottom:.9rem;margin-bottom:1.1rem;border-bottom:1px solid var(--rule-soft);
+}
+.spec-meta b{
+  font-weight:700;color:var(--ink);
+  background:var(--irid);background-size:300% 300%;padding:.1em .5em;
+}
+.spec h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.4rem,2.4vw,1.8rem);line-height:1.15;margin-bottom:.6rem}
+.spec p{color:var(--ink-soft);font-size:1.02rem;max-width:58ch}
+.spec-tags{margin-top:1rem;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.spec-tags b{font-weight:400;margin:0 .3rem;color:var(--ink);opacity:.6}
+.spec .roman{position:absolute;top:-1.05rem;right:1.2rem;background:var(--ink);color:var(--paper);font-family:var(--serif);font-size:1rem;padding:.15rem .7rem}
+
+/* ---------- why / stats ---------- */
+.why{background:var(--paper-dim)}
+.why-grid{display:grid;gap:3rem}
+@media (min-width:900px){.why-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.why h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4.5vw,3rem);line-height:1.12}
+.stat-row{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:2rem;border-top:1px solid var(--rule)}
+.stat{padding:1.2rem 1rem 1.2rem 0;border-bottom:1px solid var(--rule-soft)}
+.stat b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(1.8rem,3.5vw,2.6rem);line-height:1.1;color:var(--ink)}
+.stat span{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.why-list{list-style:none}
+.why-list li{padding:1.3rem 0;border-bottom:1px solid var(--rule-soft);display:grid;grid-template-columns:auto 1fr;gap:1.25rem;align-items:baseline}
+.why-list li:first-child{border-top:1px solid var(--rule)}
+.why-list .mark{font-family:var(--mono);font-size:.7rem;color:var(--ink-soft)}
+.why-list h3{font-family:var(--serif);font-weight:500;font-size:1.3rem;margin-bottom:.35rem}
+.why-list p{color:var(--ink-soft);font-size:1rem}
+
+/* ---------- process ---------- */
+.process-steps{list-style:none;margin-top:2.5rem;display:grid;gap:0}
+@media (min-width:820px){.process-steps{grid-template-columns:repeat(3,1fr)}}
+.process-steps li{border-top:1px solid var(--rule);padding:1.75rem 0}
+@media (min-width:820px){
+  .process-steps li{border-right:1px solid var(--rule-soft);padding:1.75rem 1.75rem 1.75rem 0;margin-right:1.75rem}
+  .process-steps li:last-child{border-right:none;margin-right:0;padding-right:0}
+}
+.step-k{
+  font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--irid);background-size:300% 300%;padding:.15em .6em;
+}
+.process-steps h3{font-family:var(--serif);font-weight:500;font-size:1.45rem;margin:.6rem 0 .55rem}
+.process-steps p{color:var(--ink-soft);font-size:1rem}
+
+/* ---------- faq ---------- */
+.faq{background:var(--paper)}
+.faq-list{margin-top:2.5rem;border-top:1px solid var(--rule)}
+.faq-item{border-bottom:1px solid var(--rule)}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1.5rem;
+  text-align:left;padding:1.4rem .25rem;min-height:44px;
+  font-family:var(--serif);font-weight:500;font-size:clamp(1.15rem,2.2vw,1.5rem);
+}
+.faq-q .ind{
+  font-family:var(--mono);font-size:1.05rem;flex:none;transition:transform .25s ease-out;
+  width:1.7em;height:1.7em;display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid var(--rule-soft);border-radius:50%;
+}
+.faq-item.open .ind{transform:rotate(45deg);background:var(--irid);background-size:300% 300%;border-color:var(--rule)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease-out}
+.faq-a p{padding:0 .25rem 1.5rem;max-width:65ch;color:var(--ink);font-size:1.05rem}
+.faq-q:hover .ind{border-color:var(--rule)}
+
+/* ---------- contact ---------- */
+.contact{background:var(--ink);color:var(--paper);border-bottom:none}
+.contact .badge{background:var(--irid);background-size:300% 300%;animation:sheen 14s ease-in-out infinite;color:var(--ink)}
+.contact h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.05;max-width:16ch}
+.contact .irid-text{color:var(--ink)}
+.contact p{margin-top:1.75rem;max-width:54ch;color:rgba(247,246,244,.75)}
+.contact .btn{border-color:rgba(247,246,244,.6);color:var(--paper)}
+.contact .btn:hover{color:var(--paper)}
+.contact .btn--solid{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.contact .btn--solid:hover{background:var(--irid);background-size:300% 300%;animation:sheen 6s ease-in-out infinite;color:var(--ink);border-color:var(--paper)}
+.contact .cta-row{margin-top:2.5rem;display:flex;gap:1.25rem;flex-wrap:wrap}
+.contact-meta{
+  margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid rgba(247,246,244,.25);
+  display:flex;flex-wrap:wrap;gap:1rem 3rem;
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
+  color:rgba(247,246,244,.65);
+}
+footer{
+  background:var(--ink);color:rgba(247,246,244,.55);
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;
+  padding:1.4rem clamp(1.25rem,5vw,4rem) 2.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(18px)}
+.rv.on{opacity:1;transform:none;transition:opacity .6s ease-out,transform .6s ease-out}
+</style>
+</head>
+<body>
+<div class="frame">
+
+<header>
+  <a class="brand" href="#top">P. Melendez <span aria-hidden="true"></span> Regulatory</a>
+  <nav aria-label="Site">
+    <a href="#services">I. Services</a>
+    <a href="#why">II. Why Me</a>
+    <a href="#process">III. Process</a>
+    <a href="#faq">IV. FAQ</a>
+    <a href="#contact">V. Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-grid">
+    <div>
+      <span class="kicker rv">Cosmetic Regulatory Consulting — MoCRA · Labeling · GMP · OTC</span>
+      <h1 id="headline">The rules, handled like <em class="irid-text">craft.</em></h1>
+      <p class="lede rv">
+        I'm Philipp Melendez — a bench-trained chemist and former pharmaceutical QC professional.
+        I take indie and growing beauty brands from "are we allowed to say that?" to
+        fully registered, correctly labeled, and inspection-ready.
+      </p>
+      <div class="cta-row rv">
+        <a class="btn btn--solid" href="mailto:philippmelendez@gmail.com?subject=Consulting%20inquiry">Book a Consultation</a>
+        <a class="btn btn--ghost" href="#services">See the Services</a>
+      </div>
+    </div>
+    <div class="hero-art rv" aria-hidden="true">
+      <!-- Flat-print laboratory still life, drawn in code -->
+      <svg viewBox="0 0 420 400" role="img" aria-label="Illustration of laboratory bottles and glassware">
+        <defs>
+          <linearGradient id="pearl" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f2dde6"/>
+            <stop offset=".35" stop-color="#dcebe2"/>
+            <stop offset=".65" stop-color="#dde4f2"/>
+            <stop offset="1" stop-color="#eadff2"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="420" height="400" fill="#efedea"/>
+        <line x1="20" y1="330" x2="400" y2="330" stroke="#17131a" stroke-width="2"/>
+        <!-- tall serum bottle -->
+        <g>
+          <rect x="55" y="170" width="60" height="160" fill="url(#pearl)" stroke="#17131a" stroke-width="2"/>
+          <rect x="70" y="140" width="30" height="30" fill="#17131a"/>
+          <rect x="75" y="118" width="20" height="22" fill="none" stroke="#17131a" stroke-width="2"/>
+          <rect x="63" y="205" width="44" height="70" fill="#f7f6f4" stroke="#17131a" stroke-width="1.5"/>
+          <text x="85" y="228" text-anchor="middle" font-family="Space Mono, monospace" font-size="8" fill="#17131a">SERUM</text>
+          <text x="85" y="242" text-anchor="middle" font-family="Space Mono, monospace" font-size="6.5" fill="#17131a">No. 01</text>
+          <line x1="68" y1="252" x2="102" y2="252" stroke="#17131a" stroke-width="1.5"/>
+          <text x="85" y="264" text-anchor="middle" font-family="Space Mono, monospace" font-size="5.5" fill="#17131a">30 mL ℮</text>
+        </g>
+        <!-- Erlenmeyer flask -->
+        <g>
+          <path d="M170 190 h28 v40 l34 100 h-96 l34 -100 z" fill="#f7f6f4" stroke="#17131a" stroke-width="2"/>
+          <path d="M158 285 h76 l8 25 h-92 z" fill="url(#pearl)"/>
+          <line x1="170" y1="190" x2="198" y2="190" stroke="#17131a" stroke-width="4"/>
+          <line x1="150" y1="305" x2="242" y2="305" stroke="#17131a" stroke-width="1" stroke-dasharray="3 4"/>
+        </g>
+        <!-- cream jar -->
+        <g>
+          <rect x="255" y="240" width="85" height="90" fill="#17131a"/>
+          <rect x="250" y="218" width="95" height="24" fill="url(#pearl)" stroke="#17131a" stroke-width="2"/>
+          <rect x="265" y="255" width="65" height="46" fill="#f7f6f4"/>
+          <text x="297" y="274" text-anchor="middle" font-family="Space Mono, monospace" font-size="8" fill="#17131a">CREAM</text>
+          <text x="297" y="287" text-anchor="middle" font-family="Space Mono, monospace" font-size="5.5" fill="#17131a">LOT 26-031</text>
+        </g>
+        <!-- dropper bottle -->
+        <g>
+          <rect x="352" y="238" width="34" height="92" fill="url(#pearl)" stroke="#17131a" stroke-width="2"/>
+          <rect x="360" y="214" width="18" height="24" fill="#17131a"/>
+          <circle cx="369" cy="206" r="9" fill="#17131a"/>
+          <line x1="369" y1="238" x2="369" y2="300" stroke="#17131a" stroke-width="1.5"/>
+          <circle cx="369" cy="312" r="4" fill="#17131a"/>
+        </g>
+        <!-- beaker small -->
+        <g>
+          <path d="M120 270 h50 v58 h-50 z" fill="none" stroke="#17131a" stroke-width="2"/>
+          <path d="M124 296 h42 v30 h-42 z" fill="#dde4f2"/>
+          <line x1="120" y1="270" x2="170" y2="270" stroke="#17131a" stroke-width="3"/>
+          <line x1="128" y1="284" x2="140" y2="284" stroke="#17131a" stroke-width="1.5"/>
+          <line x1="128" y1="306" x2="140" y2="306" stroke="#17131a" stroke-width="1.5"/>
+        </g>
+        <!-- floating notation -->
+        <text x="60" y="80" font-family="Space Mono, monospace" font-size="10" fill="#17131a" letter-spacing="2">FIG. 1 — THE BENCH</text>
+        <line x1="60" y1="90" x2="200" y2="90" stroke="#17131a" stroke-width="1" stroke-dasharray="2 4"/>
+        <text x="255" y="120" font-family="Space Mono, monospace" font-size="9" fill="#17131a">pH 5.5</text>
+        <text x="255" y="136" font-family="Space Mono, monospace" font-size="9" fill="#4a434e">25°C / 60% RH</text>
+        <circle cx="238" cy="116" r="4" fill="none" stroke="#17131a" stroke-width="1.5"/>
+      </svg>
+      <!-- rotating inspection stamp -->
+      <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true">
+        <defs>
+          <path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/>
+          <linearGradient id="pearlRing" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#d8a9bd"/>
+            <stop offset=".35" stop-color="#9fc4ae"/>
+            <stop offset=".65" stop-color="#9fb0d4"/>
+            <stop offset="1" stop-color="#c3a9d4"/>
+          </linearGradient>
+        </defs>
+        <circle cx="60" cy="60" r="56" fill="rgba(247,246,244,.6)" stroke="url(#pearlRing)" stroke-width="2.5"/>
+        <circle cx="60" cy="60" r="30" fill="none" stroke="#17131a" stroke-width="1.5"/>
+        <text font-family="Space Mono, monospace" font-size="10.5" fill="#17131a" letter-spacing="2.5">
+          <textPath href="#circ">INSPECTION READY · MOCRA COMPLIANT ·</textPath>
+        </text>
+        <text x="60" y="57" text-anchor="middle" font-family="Trirong, serif" font-size="15" fill="#17131a">✓</text>
+        <text x="60" y="72" text-anchor="middle" font-family="Space Mono, monospace" font-size="7.5" fill="#17131a">EST. LAB</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="marquee irid-bg" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <span>FDA <b>·</b></span>
+    <span>MoCRA <b>·</b></span>
+    <span>21 CFR 701 <b>·</b></span>
+    <span>ISO 22716 <b>·</b></span>
+    <span>FTC Claims <b>·</b></span>
+    <span>OTC Monographs <b>·</b></span>
+    <span>INCI Nomenclature <b>·</b></span>
+    <span>Fair Packaging &amp; Labeling Act <b>·</b></span>
+  </div>
+</div>
+
+<section id="services">
+  <span class="badge">Index of Services</span>
+  <div class="svc-head">
+    <h2 class="rv">Four disciplines, <em class="irid-text">one bench.</em></h2>
+    <p class="rv">Catalog No. PM-2026 · Rev. A</p>
+  </div>
+  <div class="spec-grid">
+    <article class="spec rv">
+      <span class="roman">I.</span>
+      <div class="spec-meta"><span>SPEC 001</span><span>STATUS: <b>ACTIVE</b></span></div>
+      <h3>MoCRA Compliance</h3>
+      <p>Facility registration, product listings, safety substantiation files, adverse-event records,
+      responsible-person duties, and the annual updates that keep it all current. The new law,
+      translated into a checklist you can actually run.</p>
+      <div class="spec-tags">Registration <b>/</b> Listings <b>/</b> Safety Files <b>/</b> Adverse Events</div>
+    </article>
+    <article class="spec rv">
+      <span class="roman">II.</span>
+      <div class="spec-meta"><span>SPEC 002</span><span>STATUS: <b>ACTIVE</b></span></div>
+      <h3>Labeling &amp; Claims Review</h3>
+      <p>INCI declarations, net contents, identity statements, warnings — and the part everyone gets
+      wrong: claims. Every word on your label checked against what FDA and FTC will let you say,
+      before a marketplace takedown says it for them.</p>
+      <div class="spec-tags">INCI <b>/</b> FTC &amp; FDA Claims <b>/</b> PDP Layout <b>/</b> Warnings</div>
+    </article>
+    <article class="spec rv">
+      <span class="roman">III.</span>
+      <div class="spec-meta"><span>SPEC 003</span><span>STATUS: <b>ACTIVE</b></span></div>
+      <h3>GMP Documentation</h3>
+      <p>SOPs, master manufacturing records, batch records, deviation and complaint handling — written
+      by someone who has actually run them in a cGMP plant. Scaled to your operation, whether that's
+      a kitchen bench or a contract manufacturer.</p>
+      <div class="spec-tags">SOPs <b>/</b> Batch Records <b>/</b> Deviations <b>/</b> Complaint Files</div>
+    </article>
+    <article class="spec rv">
+      <span class="roman">IV.</span>
+      <div class="spec-meta"><span>SPEC 004</span><span>STATUS: <b>ACTIVE</b></span></div>
+      <h3>OTC Drug Products</h3>
+      <p>Sunscreens, acne treatments, antiperspirants, skin protectants — the moment your product
+      crosses into drug territory, the rules change entirely. Monograph compliance, Drug Facts
+      panels, testing strategy, and drug establishment registration.</p>
+      <div class="spec-tags">Monographs <b>/</b> Drug Facts <b>/</b> Registration <b>/</b> Testing</div>
+    </article>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <span class="badge irid-bg badge--irid">Why Me</span>
+  <div class="why-grid">
+    <div>
+      <h2 class="rv">A chemist who has sat on <em class="irid-text">your side</em> of the bench.</h2>
+      <div class="stat-row rv">
+        <div class="stat"><b>Pharma</b><span>QC background, cGMP plants</span></div>
+        <div class="stat"><b>Founder</b><span>runs his own beauty brand</span></div>
+        <div class="stat"><b>Flat-fee</b><span>quotes before work starts</span></div>
+        <div class="stat"><b>1 day</b><span>typical reply time</span></div>
+      </div>
+    </div>
+    <ul class="why-list rv">
+      <li>
+        <span class="mark">[a]</span>
+        <div>
+          <h3>Lab-grade discipline, indie-scale pricing</h3>
+          <p>Years of pharmaceutical QC — HPLC, batch records, deviation reports — applied without the law-firm invoice. M.S. Biochemistry &amp; Molecular Biology, UCLA.</p>
+        </div>
+      </li>
+      <li>
+        <span class="mark">[b]</span>
+        <div>
+          <h3>I've been the responsible person</h3>
+          <p>I formulate and sell my own cosmetics line. MoCRA filings, labels, and GMP docs aren't theory here — they're what I do for my own products every quarter.</p>
+        </div>
+      </li>
+      <li>
+        <span class="mark">[c]</span>
+        <div>
+          <h3>Plain language, fixed scope</h3>
+          <p>You get a gap review in English, a flat quote before work begins, and documents you can maintain yourself after handoff.</p>
+        </div>
+      </li>
+      <li>
+        <span class="mark">[d]</span>
+        <div>
+          <h3>Claims that survive contact</h3>
+          <p>If an effect isn't documented, it doesn't go on your label. Honest claims keep marketplaces, the FTC, and your customers on your side.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="process">
+  <span class="badge">How It Works</span>
+  <ol class="process-steps">
+    <li class="rv">
+      <span class="step-k">Step 01</span>
+      <h3>Send what you have</h3>
+      <p>Labels, formulas, your current documentation — whatever state it's in. A napkin sketch is a fine starting point.</p>
+    </li>
+    <li class="rv">
+      <span class="step-k">Step 02</span>
+      <h3>Gap review &amp; fixed quote</h3>
+      <p>You get a plain-English readout of what's missing, what's risky, and what it costs to fix. Flat fees, agreed before work starts.</p>
+    </li>
+    <li class="rv">
+      <span class="step-k">Step 03</span>
+      <h3>Inspection-ready delivery</h3>
+      <p>Registrations filed, labels corrected, documents written — plus a walkthrough so you can maintain it yourself going forward.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="faq" id="faq">
+  <span class="badge">Frequently Asked</span>
+  <div class="faq-list">
+    <div class="faq-item rv">
+      <button class="faq-q" aria-expanded="false" aria-controls="fa1">
+        <span>Do I actually have to register under MoCRA?</span><span class="ind" aria-hidden="true">+</span>
+      </button>
+      <div class="faq-a" id="fa1" role="region">
+        <p>If you manufacture or market cosmetics in the U.S., almost certainly yes. Facilities must register with FDA and every product must be listed — with the brand on the label carrying legal duties as the "responsible person." Small businesses get some exemptions, but "small" has a specific definition. I'll tell you in one email which side you're on.</p>
+      </div>
+    </div>
+    <div class="faq-item rv">
+      <button class="faq-q" aria-expanded="false" aria-controls="fa2">
+        <span>Is my product a cosmetic or a drug?</span><span class="ind" aria-hidden="true">+</span>
+      </button>
+      <div class="faq-a" id="fa2" role="region">
+        <p>It depends on your claims and ingredients, not your marketing category. "Moisturizes" is a cosmetic claim; "treats acne" or "SPF 30" makes it an OTC drug with monograph, testing, and registration requirements. This one determination drives everything else, and it's where most brands get surprised.</p>
+      </div>
+    </div>
+    <div class="faq-item rv">
+      <button class="faq-q" aria-expanded="false" aria-controls="fa3">
+        <span>Can you review my labels before I print?</span><span class="ind" aria-hidden="true">+</span>
+      </button>
+      <div class="faq-a" id="fa3" role="region">
+        <p>Yes — that's the cheapest moment to fix them. Send the artwork or even draft copy. I check INCI order, net contents, warnings, and every claim against FDA and FTC rules, then return annotated files your designer can work from directly.</p>
+      </div>
+    </div>
+    <div class="faq-item rv">
+      <button class="faq-q" aria-expanded="false" aria-controls="fa4">
+        <span>Do you work with brand-new brands?</span><span class="ind" aria-hidden="true">+</span>
+      </button>
+      <div class="faq-a" id="fa4" role="region">
+        <p>They're most of my clients. Starting clean is far cheaper than retrofitting compliance after a takedown. If you're pre-launch, we'll build your documentation to scale from your first batch to your first contract manufacturer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <span class="badge irid-bg badge--irid">Correspondence</span>
+  <h2 class="rv">Tell me what you're <em class="irid-text">making.</em></h2>
+  <p class="rv">
+    One email is enough to start. Describe your product and where you're stuck,
+    and you'll get a direct answer on whether I can help — usually within one business day.
+  </p>
+  <div class="cta-row rv">
+    <a class="btn btn--solid" href="mailto:philippmelendez@gmail.com?subject=Consulting%20inquiry">Email Philipp</a>
+    <a class="btn" href="#services">Review the Services</a>
+  </div>
+  <div class="contact-meta">
+    <span>Bakersfield, California</span>
+    <span>MoCRA · Labeling · GMP · OTC</span>
+    <span>Replies within 1 business day</span>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 Philipp Melendez — Cosmetic Regulatory Consulting</span>
+  <span>Set in Trirong, Garamond &amp; Space Mono</span>
+</footer>
+
+</div>
+
+<script>
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Character-by-character hero headline reveal
+  var h = document.getElementById('headline');
+  function split(node){
+    var out = document.createDocumentFragment();
+    node.childNodes.forEach(function(child){
+      if(child.nodeType === 3){
+        child.textContent.split(/(\s+)/).forEach(function(word){
+          if(!word) return;
+          if(/^\s+$/.test(word)){ out.appendChild(document.createTextNode(' ')); return; }
+          var w = document.createElement('span');
+          w.style.display = 'inline-block';
+          word.split('').forEach(function(ch){
+            var s = document.createElement('span');
+            s.className = 'char';
+            s.textContent = ch;
+            w.appendChild(s);
+          });
+          out.appendChild(w);
+        });
+      } else if(child.nodeType === 1){
+        var clone = child.cloneNode(false);
+        clone.appendChild(split(child));
+        out.appendChild(clone);
+      }
+    });
+    return out;
+  }
+  var original = h.innerHTML;
+  h.textContent = '';
+  var tmp = document.createElement('div');
+  tmp.innerHTML = original;
+  h.appendChild(split(tmp));
+  var chars = h.querySelectorAll('.char');
+  if(reduced){
+    chars.forEach(function(c){ c.classList.add('on'); });
+  } else {
+    chars.forEach(function(c,i){
+      c.style.transitionDelay = (i * 0.028) + 's';
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){ c.classList.add('on'); }); });
+    });
+  }
+
+  // Scroll reveals
+  var els = document.querySelectorAll('.rv');
+  if(reduced || !('IntersectionObserver' in window)){
+    els.forEach(function(el){ el.classList.add('on'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.1 });
+    els.forEach(function(el){ io.observe(el); });
+  }
+
+  // Seamless marquee
+  var track = document.getElementById('marqueeTrack');
+  track.innerHTML += track.innerHTML;
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var panel = document.getElementById(btn.getAttribute('aria-controls'));
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+})();
+</script>
+</body>
+</html>
